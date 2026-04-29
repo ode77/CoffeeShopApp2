@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CoffeeShopApp2.Views.LoginPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#F5F5DC">
+    
+    <ScrollView>
+        <VerticalStackLayout 
+            Padding="30"
+            Spacing="20"
+            VerticalOptions="Center">
+            
+            <Label 
+                Text="☕"
+                FontSize="100"
+                HorizontalOptions="Center"
+                Margin="0,0,0,30"/>
+            
+            <Label 
+                Text="Coffee Shop"
+                FontSize="36"
+                FontAttributes="Bold"
+                TextColor="#6F4E37"
+                HorizontalOptions="Center"/>
+            
+            <Label 
+                Text="Customer Information"
+                FontSize="24"
+                TextColor="#8B4513"
+                HorizontalOptions="Center"
+                Margin="0,30,0,20"/>
+            
+            <Border 
+                Stroke="#6F4E37"
+                StrokeThickness="2"
+                BackgroundColor="White"
+                Padding="15,10">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                
+                <Entry 
+                    Text="{Binding CustomerName}"
+                    Placeholder="Customer Name"
+                    FontSize="18"
+                    TextColor="#333"/>
+            </Border>
+            
+            <Border 
+                Stroke="#6F4E37"
+                StrokeThickness="2"
+                BackgroundColor="White"
+                Padding="15,10">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                
+                <Entry 
+                    Text="{Binding PhoneNumber}"
+                    Placeholder="Phone Number"
+                    Keyboard="Telephone"
+                    FontSize="18"
+                    TextColor="#333"/>
+            </Border>
+            
+            <Button 
+                Text="Continue"
+                Command="{Binding LoginCommand}"
+                BackgroundColor="#6F4E37"
+                TextColor="White"
+                FontSize="20"
+                FontAttributes="Bold"
+                HeightRequest="55"
+                CornerRadius="10"
+                Margin="0,20,0,0"/>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+    
+</ContentPage>
